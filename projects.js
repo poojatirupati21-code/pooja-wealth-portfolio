@@ -176,7 +176,7 @@
   "downloads": [
    [
     "Pitch deck (PDF)",
-    "files/RetireMap-Pitch-Deck.pdf"
+    "RetireMap-Pitch-Deck.pdf"
    ]
   ],
   "availability": null,
@@ -477,7 +477,7 @@
   "downloads": [
    [
     "Board paper (PDF)",
-    "files/The-Silent-Revenue-Drain-FX-Hedging.pdf"
+    "The-Silent-Revenue-Drain-FX-Hedging.pdf"
    ]
   ],
   "availability": null,
